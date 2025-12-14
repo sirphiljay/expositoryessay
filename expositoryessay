@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expository Essay Notes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        ul {
+            margin: 0 0 20px 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .tip {
+            background-color: #e7f3fe;
+            border-left: 4px solid #2196F3;
+            padding: 10px 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+
+        .collapsible {
+            background-color: #f1f1f1;
+            color: #444;
+            cursor: pointer;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 16px;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        .active, .collapsible:hover {
+            background-color: #ddd;
+        }
+
+        .content {
+            padding: 0 15px;
+            display: none;
+            overflow: hidden;
+            background-color: #fafafa;
+            margin-bottom: 10px;
+            border-left: 3px solid #4CAF50;
+        }
+
+        .example-button {
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .example-button:hover {
+            background-color: #1976D2;
+        }
+
+        footer {
+            text-align: center;
+            margin: 20px 0;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Expository Essay Notes</h1>
+    </header>
+
+    <main>
+        <button type="button" class="collapsible">1. Definition</button>
+        <div class="content">
+            <p>An <strong>expository essay</strong> explains, informs, or presents information clearly and logically. Its main goal is to <strong>help the reader understand a topic</strong> using facts, evidence, and examples. It does not include personal opinions unless required.</p>
+        </div>
+
+        <button type="button" class="collapsible">2. Purpose</button>
+        <div class="content">
+            <ul>
+                <li>Explain a topic clearly</li>
+                <li>Provide facts, examples, or evidence to support ideas</li>
+                <li>Teach or inform the reader</li>
+            </ul>
+        </div>
+
+        <button type="button" class="collapsible">3. Structure</button>
+        <div class="content">
+            <ul>
+                <li><strong>Introduction:</strong> Hook + Thesis Statement 
+                    <button class="example-button" onclick="alert('Example Thesis: Technology in education improves learning but also presents challenges.')">See Example</button>
+                </li>
+                <li><strong>Body Paragraphs:</strong> Each has one main idea with supporting details. Use signal words:
+                    <ul>
+                        <li>Cause & Effect: because, therefore</li>
+                        <li>Compare & Contrast: however, similarly</li>
+                        <li>Listing: first, next, finally</li>
+                    </ul>
+                </li>
+                <li><strong>Conclusion:</strong> Summarize main ideas and restate thesis</li>
+            </ul>
+        </div>
+
+        <button type="button" class="collapsible">4. Key Features</button>
+        <div class="content">
+            <ul>
+                <li>Clear and logical organization</li>
+                <li>Evidence-based: facts, examples, statistics</li>
+                <li>Formal tone</li>
+                <li>Objective writing</li>
+            </ul>
+        </div>
+
+        <button type="button" class="collapsible">5. Common Types</button>
+        <div class="content">
+            <ul>
+                <li>Definition Essay</li>
+                <li>Comparison and Contrast Essay</li>
+                <li>Cause and Effect Essay</li>
+                <li>Process Essay</li>
+                <li>Problem and Solution Essay</li>
+            </ul>
+        </div>
+
+        <button type="button" class="collapsible">6. Tips for Reading</button>
+        <div class="content">
+            <div class="tip">
+                - Look for the thesis statement (usually in the introduction)<br>
+                - Identify main ideas in each paragraph<br>
+                - Highlight facts, examples, and evidence<br>
+                - Notice signal words showing relationships<br>
+                - Summarize each paragraph in one sentence
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Expository Essay Guide
+    </footer>
+
+    <script>
+        const coll = document.getElementsByClassName("collapsible");
+        for (let i = 0; i < coll.length; i++) {
+            coll[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                const content = this.nextElementSibling;
+                if (content.style.display === "block") {
+                    content.style.display = "none";
+                } else {
+                    content.style.display = "block";
+                }
+            });
+        }
+    </script>
+</body>
+</html>
